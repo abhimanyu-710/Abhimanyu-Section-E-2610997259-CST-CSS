@@ -1,0 +1,70 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    margin: 0;
+    padding: 10px;
+}
+
+.profile-section {
+    border: 2px solid black;
+    margin: 20px;
+    padding: 25px;
+    background-color: #ffffff;
+}
+
+.department-heading {
+    text-align: center;
+    text-transform: capitalize;
+    color: darkgreen;
+    margin-top: 0;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+}
+
+.employee-name {
+    font-family: Arial;
+    font-size: 30px;
+    color: darkblue;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+
+.designation {
+    font-size: 20px;
+    font-style: italic;
+    letter-spacing: 2px;
+    margin-top: 0;
+    margin-bottom: 18px;
+    color: #333333;
+}
+
+.intro {
+    font-family: Georgia;
+    font-size: 16px;
+    line-height: 1.8;
+    text-align: justify;
+    margin-top: 0;
+    margin-bottom: 22px;
+}
+
+.details-section {
+    border: 1px dashed gray;
+    padding: 18px;
+    margin-top: 15px;
+}
+
+.details-section h3 {
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+.details-section p {
+    margin: 8px 0;
+}
+
+.email {
+    text-decoration: underline;
+    color: #0056b3;
+}
